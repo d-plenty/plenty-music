@@ -1,48 +1,44 @@
 # household: failure
 
-- commit: 2d6477638b527b95a0e22edecec1ac6f16e466b8
+- commit: cd1ae664679c7ec6ec333f0612d753f099a88d35
 - ref: main
-- run: https://github.com/d-plenty/plenty-music/actions/runs/47108160828
-- time: 2026-12-03T12:49:07Z
+- run: https://github.com/d-plenty/plenty-music/actions/runs/47109454824
+- time: 2026-12-03T12:52:33Z
 
 ## Errors
 ```
-e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/Jam.kt:231:62 Unresolved reference 'toast'.
 e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/Library.kt:86:51 Return type mismatch: expected 'LibrarySnapshot', actual 'Any'.
-e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/ListenActivity.kt:97:5 'onRequestPermissionsResult' overrides nothing. Potential signatures for overriding:
-fun onRequestPermissionsResult(requestCode: Int, permissions: Array<String>, grantResults: IntArray): Unit
-fun onRequestPermissionsResult(p0: Int, p1: Array<(out) String!>, p2: IntArray, p3: Int): Unit
-e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/ListenActivity.kt:98:55 Argument type mismatch: actual type is 'Array<CapturedType(out String)>', but 'Array<String>' was expected.
 e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/ListenActivity.kt:220:142 Argument type mismatch: actual type is 'LinearLayout', but 'Context' was expected.
-e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/MainActivity.kt:111:5 'onRequestPermissionsResult' overrides nothing. Potential signatures for overriding:
-fun onRequestPermissionsResult(requestCode: Int, permissions: Array<String>, grantResults: IntArray): Unit
-fun onRequestPermissionsResult(p0: Int, p1: Array<(out) String!>, p2: IntArray, p3: Int): Unit
-e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/MainActivity.kt:112:55 Argument type mismatch: actual type is 'Array<CapturedType(out String)>', but 'Array<String>' was expected.
-e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/MiniPlayer.kt:59:30 Argument type mismatch: actual type is '() -> Boolean', but '() -> Unit' was expected.
-e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/MiniPlayer.kt:65:36 Argument type mismatch: actual type is '() -> Boolean', but '() -> Unit' was expected.
-e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/player/MusicPlayer.kt:112:26 Return type of 'fun onPlaybackStateChanged(playbackState: Int): Boolean' is not a subtype of the return type of the overridden member 'fun onPlaybackStateChanged(p0: Int): Unit' defined in 'androidx.media3.common.Player.Listener'.
-e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/player/MusicPlayer.kt:113:26 Return type of 'fun onShuffleModeEnabledChanged(shuffleModeEnabled: Boolean): Boolean' is not a subtype of the return type of the overridden member 'fun onShuffleModeEnabledChanged(p0: Boolean): Unit' defined in 'androidx.media3.common.Player.Listener'.
-e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/player/MusicPlayer.kt:114:26 Return type of 'fun onRepeatModeChanged(repeatMode: Int): Boolean' is not a subtype of the return type of the overridden member 'fun onRepeatModeChanged(p0: Int): Unit' defined in 'androidx.media3.common.Player.Listener'.
-e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/player/MusicPlayer.kt:274:17 Unresolved reference 'CarMode'.
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796301852003.json
 
-[Incubating] Problems report is available at: file:///home/runner/work/plenty-music/plenty-music/build/reports/problems/problems-report.html
+> Task :app:compileFossDebugKotlin FAILED
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796302216616.json
 
+--
 FAILURE: Build failed with an exception.
 
 * What went wrong:
 Execution failed for task ':app:compileFossDebugKotlin' (registered by plugin 'com.android.internal.application').
 > A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
-   > Kotlin compiler: UNRESOLVED_REFERENCE
+   > Kotlin compiler: RETURN_TYPE_MISMATCH
        Kotlin compiler error
-         Unresolved reference 'toast'.
-         Location: /home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/Jam.kt:231
-
-* Try:
-> Run with --stacktrace option to get the stack trace.
+         Return type mismatch: expected 'LibrarySnapshot', actual 'Any'.
 ```
 ## End of the log
 ```
+w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/Resources.kt:11:20 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/Resources.kt:20:125 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/Resources.kt:23:20 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/String.kt:123:37 'enum entry WEBP: Bitmap.CompressFormat' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/String.kt:336:55 Redundant call of conversion method.
+w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/TabLayout.kt:8:5 'fun setOnTabSelectedListener(p0: TabLayout.OnTabSelectedListener?): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/View.kt:55:29 'static field FLAG_IGNORE_GLOBAL_SETTING: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/View.kt:68:19 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/View.kt:70:19 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/Constants.kt:665:48 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/Constants.kt:699:62 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/Constants.kt:699:65 'static field PROTOCOL_SKYPE: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:407:29 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:408:29 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:408:32 'static field PROTOCOL: String' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:409:29 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:409:32 'static field CUSTOM_PROTOCOL: String' is deprecated. Deprecated in Java.
@@ -115,27 +111,13 @@ w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/ma
 > Task :plenty-apps:commons:compressDebugJavaRes
 > Task :plenty-apps:commons:bundleLibCompileToJarDebug
 > Task :plenty-apps:commons:bundleLibRuntimeToDirDebug
-> Task :app:mergeLibDexFossDebug
+
+> Task :app:compileFossDebugKotlin
+e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/Library.kt:86:51 Return type mismatch: expected 'LibrarySnapshot', actual 'Any'.
+e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/ListenActivity.kt:220:142 Argument type mismatch: actual type is 'LinearLayout', but 'Context' was expected.
 
 > Task :app:compileFossDebugKotlin FAILED
-e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/Jam.kt:231:62 Unresolved reference 'toast'.
-e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/Library.kt:86:51 Return type mismatch: expected 'LibrarySnapshot', actual 'Any'.
-e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/ListenActivity.kt:97:5 'onRequestPermissionsResult' overrides nothing. Potential signatures for overriding:
-fun onRequestPermissionsResult(requestCode: Int, permissions: Array<String>, grantResults: IntArray): Unit
-fun onRequestPermissionsResult(p0: Int, p1: Array<(out) String!>, p2: IntArray, p3: Int): Unit
-e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/ListenActivity.kt:98:55 Argument type mismatch: actual type is 'Array<CapturedType(out String)>', but 'Array<String>' was expected.
-e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/ListenActivity.kt:220:142 Argument type mismatch: actual type is 'LinearLayout', but 'Context' was expected.
-e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/MainActivity.kt:111:5 'onRequestPermissionsResult' overrides nothing. Potential signatures for overriding:
-fun onRequestPermissionsResult(requestCode: Int, permissions: Array<String>, grantResults: IntArray): Unit
-fun onRequestPermissionsResult(p0: Int, p1: Array<(out) String!>, p2: IntArray, p3: Int): Unit
-e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/MainActivity.kt:112:55 Argument type mismatch: actual type is 'Array<CapturedType(out String)>', but 'Array<String>' was expected.
-e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/MiniPlayer.kt:59:30 Argument type mismatch: actual type is '() -> Boolean', but '() -> Unit' was expected.
-e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/MiniPlayer.kt:65:36 Argument type mismatch: actual type is '() -> Boolean', but '() -> Unit' was expected.
-e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/player/MusicPlayer.kt:112:26 Return type of 'fun onPlaybackStateChanged(playbackState: Int): Boolean' is not a subtype of the return type of the overridden member 'fun onPlaybackStateChanged(p0: Int): Unit' defined in 'androidx.media3.common.Player.Listener'.
-e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/player/MusicPlayer.kt:113:26 Return type of 'fun onShuffleModeEnabledChanged(shuffleModeEnabled: Boolean): Boolean' is not a subtype of the return type of the overridden member 'fun onShuffleModeEnabledChanged(p0: Boolean): Unit' defined in 'androidx.media3.common.Player.Listener'.
-e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/player/MusicPlayer.kt:114:26 Return type of 'fun onRepeatModeChanged(repeatMode: Int): Boolean' is not a subtype of the return type of the overridden member 'fun onRepeatModeChanged(p0: Int): Unit' defined in 'androidx.media3.common.Player.Listener'.
-e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/player/MusicPlayer.kt:274:17 Unresolved reference 'CarMode'.
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796301852003.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796302216616.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-music/plenty-music/build/reports/problems/problems-report.html
 
@@ -144,10 +126,10 @@ FAILURE: Build failed with an exception.
 * What went wrong:
 Execution failed for task ':app:compileFossDebugKotlin' (registered by plugin 'com.android.internal.application').
 > A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
-   > Kotlin compiler: UNRESOLVED_REFERENCE
+   > Kotlin compiler: RETURN_TYPE_MISMATCH
        Kotlin compiler error
-         Unresolved reference 'toast'.
-         Location: /home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/Jam.kt:231
+         Return type mismatch: expected 'LibrarySnapshot', actual 'Any'.
+         Location: /home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/Library.kt:86
 
 * Try:
 > Run with --stacktrace option to get the stack trace.
@@ -161,6 +143,6 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD FAILED in 5m 1s
-55 actionable tasks: 55 executed
+BUILD FAILED in 2m 21s
+54 actionable tasks: 54 executed
 ```
