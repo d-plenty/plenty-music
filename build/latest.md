@@ -1,9 +1,9 @@
 # build: failure
 
-- commit: 81e7f792dc959d59268cc96fefb135fd7d237f84
+- commit: 67991b21750c1395a0ac072ec1380b264d8697b9
 - ref: main
-- run: https://github.com/d-plenty/plenty-music/actions/runs/47110404932
-- time: 2026-12-03T12:57:31Z
+- run: https://github.com/d-plenty/plenty-music/actions/runs/47110586235
+- time: 2026-12-03T13:06:18Z
 
 ## Errors
 ```
@@ -93,18 +93,18 @@ w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/ma
 
 > Task :plenty-apps:commons:compileDebugJavaWithJavac
 > Task :plenty-apps:commons:compressDebugJavaRes
-> Task :plenty-apps:commons:bundleLibCompileToJarDebug
 > Task :plenty-apps:commons:bundleLibRuntimeToJarDebug
+> Task :plenty-apps:commons:bundleLibCompileToJarDebug
 > Task :plenty-apps:commons:bundleLibRuntimeToDirDebug
 
 > Task :app:compileFossDebugKotlin
 w: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/Http.kt:72:86 Condition is always 'true'.
 w: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/listen/Listen.kt:93:68 Cast is redundant.
 
+> Task :app:mergeLibDexFossDebug
 > Task :app:compileFossDebugJavaWithJavac
 > Task :app:compressFossDebugJavaRes
 > Task :app:mergeFossDebugJavaResource
-> Task :app:mergeLibDexFossDebug
 > Task :app:dexBuilderFossDebug
 > Task :app:bundleFossDebugClassesToRuntimeJar
 > Task :app:bundleFossDebugClassesToCompileJar
@@ -116,7 +116,7 @@ e: file:///home/runner/work/plenty-music/plenty-music/app/src/test/kotlin/family
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796302547786.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796303065402.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-music/plenty-music/build/reports/problems/problems-report.html
 
@@ -142,6 +142,6 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD FAILED in 1m 46s
+BUILD FAILED in 1m 56s
 67 actionable tasks: 67 executed
 ```
