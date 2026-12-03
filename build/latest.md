@@ -1,43 +1,29 @@
 # build: failure
 
-- commit: cd1ae664679c7ec6ec333f0612d753f099a88d35
+- commit: 81e7f792dc959d59268cc96fefb135fd7d237f84
 - ref: main
-- run: https://github.com/d-plenty/plenty-music/actions/runs/47109454445
-- time: 2026-12-03T12:51:43Z
+- run: https://github.com/d-plenty/plenty-music/actions/runs/47110404932
+- time: 2026-12-03T12:57:31Z
 
 ## Errors
 ```
-e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/Library.kt:86:51 Return type mismatch: expected 'LibrarySnapshot', actual 'Any'.
-e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/ListenActivity.kt:220:142 Argument type mismatch: actual type is 'LinearLayout', but 'Context' was expected.
+e: file:///home/runner/work/plenty-music/plenty-music/app/src/test/kotlin/family/plenty/music/MusicTest.kt:123:75 Argument type mismatch: actual type is 'Int', but 'String' was expected.
 
-> Task :app:compileFossDebugKotlin FAILED
-> Task :app:mergeLibDexFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796302208290.json
+> Task :app:packageFossDebug
+> Task :app:createFossDebugApkListingFileRedirect
+> Task :app:assembleFossDebug
 --
 FAILURE: Build failed with an exception.
 
 * What went wrong:
-Execution failed for task ':app:compileFossDebugKotlin' (registered by plugin 'com.android.internal.application').
+Execution failed for task ':app:compileFossDebugUnitTestKotlin' (registered by plugin 'com.android.internal.application').
 > A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
-   > Kotlin compiler: RETURN_TYPE_MISMATCH
+   > Kotlin compiler: ARGUMENT_TYPE_MISMATCH
        Kotlin compiler error
-         Return type mismatch: expected 'LibrarySnapshot', actual 'Any'.
+         Argument type mismatch: actual type is 'Int', but 'String' was expected.
 ```
 ## End of the log
 ```
-w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/Resources.kt:23:20 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/String.kt:123:37 'enum entry WEBP: Bitmap.CompressFormat' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/String.kt:336:55 Redundant call of conversion method.
-w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/TabLayout.kt:8:5 'fun setOnTabSelectedListener(p0: TabLayout.OnTabSelectedListener?): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/View.kt:55:29 'static field FLAG_IGNORE_GLOBAL_SETTING: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/View.kt:68:19 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/View.kt:70:19 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/Constants.kt:665:48 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/Constants.kt:699:62 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/Constants.kt:699:65 'static field PROTOCOL_SKYPE: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:407:29 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:408:29 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:408:32 'static field PROTOCOL: String' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:409:29 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:409:32 'static field CUSTOM_PROTOCOL: String' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:413:69 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
@@ -112,24 +98,37 @@ w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/ma
 > Task :plenty-apps:commons:bundleLibRuntimeToDirDebug
 
 > Task :app:compileFossDebugKotlin
-e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/Library.kt:86:51 Return type mismatch: expected 'LibrarySnapshot', actual 'Any'.
-e: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/ListenActivity.kt:220:142 Argument type mismatch: actual type is 'LinearLayout', but 'Context' was expected.
+w: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/Http.kt:72:86 Condition is always 'true'.
+w: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/listen/Listen.kt:93:68 Cast is redundant.
 
-> Task :app:compileFossDebugKotlin FAILED
+> Task :app:compileFossDebugJavaWithJavac
+> Task :app:compressFossDebugJavaRes
+> Task :app:mergeFossDebugJavaResource
 > Task :app:mergeLibDexFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796302208290.json
+> Task :app:dexBuilderFossDebug
+> Task :app:bundleFossDebugClassesToRuntimeJar
+> Task :app:bundleFossDebugClassesToCompileJar
+> Task :app:mergeProjectDexFossDebug
+
+> Task :app:compileFossDebugUnitTestKotlin FAILED
+e: file:///home/runner/work/plenty-music/plenty-music/app/src/test/kotlin/family/plenty/music/MusicTest.kt:123:75 Argument type mismatch: actual type is 'Int', but 'String' was expected.
+
+> Task :app:packageFossDebug
+> Task :app:createFossDebugApkListingFileRedirect
+> Task :app:assembleFossDebug
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796302547786.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-music/plenty-music/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
 
 * What went wrong:
-Execution failed for task ':app:compileFossDebugKotlin' (registered by plugin 'com.android.internal.application').
+Execution failed for task ':app:compileFossDebugUnitTestKotlin' (registered by plugin 'com.android.internal.application').
 > A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
-   > Kotlin compiler: RETURN_TYPE_MISMATCH
+   > Kotlin compiler: ARGUMENT_TYPE_MISMATCH
        Kotlin compiler error
-         Return type mismatch: expected 'LibrarySnapshot', actual 'Any'.
-         Location: /home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/Library.kt:86
+         Argument type mismatch: actual type is 'Int', but 'String' was expected.
+         Location: /home/runner/work/plenty-music/plenty-music/app/src/test/kotlin/family/plenty/music/MusicTest.kt:123
 
 * Try:
 > Run with --stacktrace option to get the stack trace.
@@ -143,6 +142,6 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD FAILED in 1m 38s
-57 actionable tasks: 57 executed
+BUILD FAILED in 1m 46s
+67 actionable tasks: 67 executed
 ```
