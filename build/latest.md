@@ -1,9 +1,9 @@
 # build: success
 
-- commit: bc86ded98d7c2ad9495503d957510d24582826fb
+- commit: 5a2325c0ff15a51d125497a5ea8574c72ee6fac5
 - ref: main
-- run: https://github.com/d-plenty/plenty-music/actions/runs/47116148044
-- time: 2026-12-03T13:32:51Z
+- run: https://github.com/d-plenty/plenty-music/actions/runs/47117789156
+- time: 2026-12-03T13:43:48Z
 
 ## Errors
 ```
@@ -106,8 +106,8 @@ w: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family
 > Task :app:compressFossDebugJavaRes
 > Task :app:mergeFossDebugJavaResource
 > Task :app:dexBuilderFossDebug
-> Task :app:bundleFossDebugClassesToCompileJar
 > Task :app:bundleFossDebugClassesToRuntimeJar
+> Task :app:bundleFossDebugClassesToCompileJar
 > Task :app:mergeProjectDexFossDebug
 > Task :app:compileFossDebugUnitTestKotlin
 > Task :app:compileFossDebugUnitTestJavaWithJavac NO-SOURCE
@@ -117,7 +117,7 @@ w: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796304645539.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796305328765.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-music/plenty-music/build/reports/problems/problems-report.html
 
@@ -127,7 +127,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 9s
+BUILD SUCCESSFUL in 1m 41s
 70 actionable tasks: 70 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 ```
