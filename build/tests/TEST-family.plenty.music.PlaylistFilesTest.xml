@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="family.plenty.music.PlaylistFilesTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-03T13:21:50.091Z" hostname="runnervm3lb7s" time="0.069">
+<testsuite name="family.plenty.music.PlaylistFilesTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-03T13:32:31.474Z" hostname="runnervm3lb7s" time="0.077">
   <properties/>
-  <testcase name="spotifyDataDownload" classname="family.plenty.music.PlaylistFilesTest" time="0.03"/>
+  <testcase name="spotifyDataDownload" classname="family.plenty.music.PlaylistFilesTest" time="0.027"/>
   <testcase name="csvRoundTrip" classname="family.plenty.music.PlaylistFilesTest" time="0.003"/>
   <testcase name="exportifyCsv" classname="family.plenty.music.PlaylistFilesTest" time="0.0"/>
-  <testcase name="jspf" classname="family.plenty.music.PlaylistFilesTest" time="0.001"/>
-  <testcase name="xspf" classname="family.plenty.music.PlaylistFilesTest" time="0.033"/>
+  <testcase name="jspf" classname="family.plenty.music.PlaylistFilesTest" time="0.0"/>
+  <testcase name="xspf" classname="family.plenty.music.PlaylistFilesTest" time="0.043"/>
   <testcase name="m3uWithExtinf" classname="family.plenty.music.PlaylistFilesTest" time="0.001"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
