@@ -1,9 +1,9 @@
 # screens: cancelled
 
-- commit: 67991b21750c1395a0ac072ec1380b264d8697b9
+- commit: bc86ded98d7c2ad9495503d957510d24582826fb
 - ref: main
-- run: https://github.com/d-plenty/plenty-music/actions/runs/47110586097
-- time: 2026-12-03T13:07:20Z
+- run: https://github.com/d-plenty/plenty-music/actions/runs/47116148049
+- time: 2026-12-03T13:38:20Z
 
 ## Errors
 ```
@@ -103,12 +103,12 @@ w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/ma
 > Task :plenty-apps:commons:compressDebugJavaRes
 > Task :plenty-apps:commons:bundleLibCompileToJarDebug
 > Task :plenty-apps:commons:bundleLibRuntimeToDirDebug
-> Task :app:mergeLibDexFossDebug
 
 > Task :app:compileFossDebugKotlin
 w: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/Http.kt:72:86 Condition is always 'true'.
 w: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family/plenty/music/listen/Listen.kt:93:68 Cast is redundant.
 
+> Task :app:mergeLibDexFossDebug
 > Task :app:compileFossDebugJavaWithJavac
 > Task :app:compressFossDebugJavaRes
 > Task :app:mergeFossDebugJavaResource
@@ -117,7 +117,7 @@ w: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/family
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796302755594.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796304935658.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-music/plenty-music/build/reports/problems/problems-report.html
 
@@ -127,7 +127,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 1m 55s
+BUILD SUCCESSFUL in 2m 32s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 ```
