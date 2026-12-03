@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.plentysoftware.music.SmartPlanTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-03T15:19:53.295Z" hostname="runnervm3lb7s" time="0.009">
+  <properties/>
+  <testcase name="byteLimitCountsManualDownloads" classname="org.plentysoftware.music.SmartPlanTest" time="0.005"/>
+  <testcase name="skipsTooBigButKeepsGoing" classname="org.plentysoftware.music.SmartPlanTest" time="0.001"/>
+  <testcase name="songLimit" classname="org.plentysoftware.music.SmartPlanTest" time="0.002"/>
+  <testcase name="noRepeats" classname="org.plentysoftware.music.SmartPlanTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
