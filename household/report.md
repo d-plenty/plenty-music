@@ -2,7 +2,9 @@
 
 ## Problems
 
-- Leave and join again: no Plenty Connect page in Settings
+None found.
+Screen: normal, 1080x2400
+
 
 ## Plenty Connect app first
 
@@ -142,7 +144,7 @@ Settings > About
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["Google sdk_gphone64_x86_64", "dev_Ywein8Hk.", "on", null]], "records": {}}
+- first install, after the Plenty Connect app: {"devices": [["Google sdk_gphone64_x86_64", "dev___-j0CsI.", "on", null]], "records": {}}
 
 ![reinstalled: first open 1](shots/030-reinstalled-first-open-1.png)  
 reinstalled: first open 1
@@ -156,10 +158,18 @@ reinstalled: first open 3
 ![reinstalled: after Use Plenty Connect](shots/033-reinstalled-after-use-plenty-connect.png)  
 reinstalled: after Use Plenty Connect
 
-- uninstalled and installed again: {"devices": [["Google sdk_gphone64_x86_64", "dev_Ywein8Hk.", "removed", "dev_0R221DF5VHOS"], ["Google sdk_gphone64_x86_64", "dev_0R221DF5.", "on", null]], "records": {}}
+- uninstalled and installed again: {"devices": [["Google sdk_gphone64_x86_64", "dev___-j0CsI.", "removed", "dev_NXEHBsh0oqq4"], ["Google sdk_gphone64_x86_64", "dev_NXEHBsh0.", "on", null]], "records": {}}
 
 ![reinstalled: main screen](shots/034-reinstalled-main-screen.png)  
 reinstalled: main screen
+
+![Plenty Connect page](shots/035-plenty-connect-page.png)  
+Plenty Connect page
+
+![left Plenty Connect](shots/036-left-plenty-connect.png)  
+left Plenty Connect
+
+- left and joined again: {"devices": [["Google sdk_gphone64_x86_64", "dev___-j0CsI.", "removed", "dev_NXEHBsh0oqq4"], ["Google sdk_gphone64_x86_64", "dev_NXEHBsh0.", "on", null]], "records": {}}
 # The test household
 
 - Declan (admin): the app on the emulator joins as him.
@@ -169,9 +179,12 @@ reinstalled: main screen
   Groceries list, a Wi-Fi note (view only), Aunty May (a family contact), a library card in Wallet.
 - Declan's old phone (removed from the server): one of each thing for every app, "From your old phone (…)". They must come back.
 - Declan's work phone (still on the server): one of each, "From your other phone (…)". They stay that phone's.
+- Recordings (with their audio): one from the old phone, one from the work phone, and "Sam's voice memo" shared with Declan, view only.
+- Recipes: a meal on the plan with each recipe. Files: Declan's settings with two clouds, from the old phone.
+- Talk: a contact, a call and a text from each phone (and the same for Contacts, Phone and Messages on their own).
 
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.11.1 on port 8787, data in /tmp/household-yRnlOp
+Plenty Connect 0.12.0 on port 8787, data in /tmp/household-kAcwh8
 ```
