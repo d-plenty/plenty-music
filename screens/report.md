@@ -98,30 +98,34 @@ Settings > Language and region
 
 - Settings > Language and region: opened a new screen or dialog
 
-![Settings > Plenty Connect](shots/024-settings-plenty-connect.png)  
+- Settings > Notification settings: opened another app (com.android.settings)
+
+![Settings > About Notification settings](shots/024-settings-about-notification-settings.png)  
+Settings > About Notification settings
+
+- Settings > About Notification settings: opened a new screen or dialog
+
+![Settings > Plenty Connect](shots/025-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Your data](shots/025-settings-your-data.png)  
+![Settings > Your data](shots/026-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen or dialog
 
-![Settings > Recycle bin](shots/026-settings-recycle-bin.png)  
+![Settings > Recycle bin](shots/027-settings-recycle-bin.png)  
 Settings > Recycle bin
 
 - Settings > Recycle bin: opened a new screen or dialog
 
-![Settings > About Recycle bin](shots/027-settings-about-recycle-bin.png)  
+![Settings > About Recycle bin](shots/028-settings-about-recycle-bin.png)  
 Settings > About Recycle bin
 
 - Settings > About Recycle bin: opened a new screen or dialog
 
-![Settings > Privacy and security](shots/028-settings-privacy-and-security.png)  
-Settings > Privacy and security
-
-- Settings > Privacy and security: opened a new screen or dialog
+- Settings > Privacy and security: opened another app (com.google.android.apps.nexuslauncher)
 
 ![Settings > Advanced](shots/029-settings-advanced.png)  
 Settings > Advanced
@@ -230,39 +234,46 @@ Settings > Language and region
 
 - Settings > Language and region: opened a new screen or dialog
 
-![Settings > Plenty Connect](shots/054-settings-plenty-connect.png)  
+- Settings > Notification settings: opened another app (com.android.settings)
+
+![Settings > About Notification settings](shots/054-settings-about-notification-settings.png)  
+Settings > About Notification settings
+
+- Settings > About Notification settings: opened a new screen or dialog
+
+![Settings > Plenty Connect](shots/055-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Your data](shots/055-settings-your-data.png)  
+![Settings > Your data](shots/056-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen or dialog
 
-![Settings > Recycle bin](shots/056-settings-recycle-bin.png)  
+![Settings > Recycle bin](shots/057-settings-recycle-bin.png)  
 Settings > Recycle bin
 
 - Settings > Recycle bin: opened a new screen or dialog
 
-![Settings > About Recycle bin](shots/057-settings-about-recycle-bin.png)  
+![Settings > About Recycle bin](shots/058-settings-about-recycle-bin.png)  
 Settings > About Recycle bin
 
 - Settings > About Recycle bin: opened a new screen or dialog
 
-![Settings > Privacy and security](shots/058-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/059-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen or dialog
 
-![Settings > Advanced](shots/059-settings-advanced.png)  
+![Settings > Advanced](shots/060-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/060-settings-about.png)  
+![Settings > About](shots/061-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen or dialog
@@ -271,5 +282,5 @@ Settings > About
 ## The icon on the home screen
 
 
-![app drawer](shots/061-app-drawer.png)  
+![app drawer](shots/062-app-drawer.png)  
 app drawer
