@@ -19,53 +19,41 @@ light: first open 3
 ![light: first open 4](shots/004-light-first-open-4.png)  
 light: first open 4
 
-![light: first open 5](shots/005-light-first-open-5.png)  
-light: first open 5
-
-![light: first open 6](shots/006-light-first-open-6.png)  
-light: first open 6
-
-![light: first open 7](shots/007-light-first-open-7.png)  
-light: first open 7
-
-![light: first open 8](shots/008-light-first-open-8.png)  
-light: first open 8
-
-![light: main screen](shots/009-light-main-screen.png)  
+![light: main screen](shots/005-light-main-screen.png)  
 light: main screen
 
-![light: top bar Listen: find out what's playing](shots/010-light-top-bar-listen-find-out-what-s-playing.png)  
+![light: top bar Listen: find out what's playing](shots/006-light-top-bar-listen-find-out-what-s-playing.png)  
 light: top bar Listen: find out what's playing
 
-![light: settings](shots/011-light-settings.png)  
+![light: settings](shots/007-light-settings.png)  
 light: settings
 
-![Settings > Music sources, 1 on](shots/012-settings-music-sources-1-on.png)  
+![Settings > Music sources, 1 on](shots/008-settings-music-sources-1-on.png)  
 Settings > Music sources, 1 on
 
 - Settings > Music sources, 1 on: opened a new screen or dialog
 
-![Settings > Sound, Flat on This phone](shots/013-settings-sound-flat-on-this-phone.png)  
+![Settings > Sound, Flat on This phone](shots/009-settings-sound-flat-on-this-phone.png)  
 Settings > Sound, Flat on This phone
 
 - Settings > Sound, Flat on This phone: opened a new screen or dialog
 
-![Settings > Streaming and downloads](shots/014-settings-streaming-and-downloads.png)  
+![Settings > Streaming and downloads](shots/010-settings-streaming-and-downloads.png)  
 Settings > Streaming and downloads
 
 - Settings > Streaming and downloads: opened a new screen or dialog
 
-![Settings > Listen, Shazam](shots/015-settings-listen-shazam.png)  
+![Settings > Listen, Shazam](shots/011-settings-listen-shazam.png)  
 Settings > Listen, Shazam
 
 - Settings > Listen, Shazam: opened a new screen or dialog
 
-![Settings > Requests](shots/016-settings-requests.png)  
+![Settings > Requests](shots/012-settings-requests.png)  
 Settings > Requests
 
 - Settings > Requests: opened a new screen or dialog
 
-![Settings > Speakers](shots/017-settings-speakers.png)  
+![Settings > Speakers](shots/013-settings-speakers.png)  
 Settings > Speakers
 
 - Settings > Speakers: opened a new screen or dialog
@@ -74,17 +62,29 @@ Settings > Speakers
 ## dark
 
 
-![dark: first open 1](shots/018-dark-first-open-1.png)  
+![dark: first open 1](shots/014-dark-first-open-1.png)  
 dark: first open 1
 
-![dark: first open 2](shots/019-dark-first-open-2.png)  
+![dark: first open 2](shots/015-dark-first-open-2.png)  
 dark: first open 2
 
-![dark: first open 3](shots/020-dark-first-open-3.png)  
+![dark: first open 3](shots/016-dark-first-open-3.png)  
 dark: first open 3
 
-![dark: first open 4](shots/021-dark-first-open-4.png)  
+![dark: first open 4](shots/017-dark-first-open-4.png)  
 dark: first open 4
+
+![dark: first open 5](shots/018-dark-first-open-5.png)  
+dark: first open 5
+
+![dark: first open 6](shots/019-dark-first-open-6.png)  
+dark: first open 6
+
+![dark: first open 7](shots/020-dark-first-open-7.png)  
+dark: first open 7
+
+![dark: first open 8](shots/021-dark-first-open-8.png)  
+dark: first open 8
 
 ![dark: main screen](shots/022-dark-main-screen.png)  
 dark: main screen
