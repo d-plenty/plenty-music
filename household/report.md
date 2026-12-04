@@ -84,10 +84,10 @@ Settings > Speakers
 
 - Settings > Speakers: opened a new screen or dialog
 
-![Settings > Car mode, Opens by itself in the car](shots/020-settings-car-mode-opens-by-itself-in-the-car.png)  
-Settings > Car mode, Opens by itself in the car
+![Settings > Car mode, Opens by itself](shots/020-settings-car-mode-opens-by-itself.png)  
+Settings > Car mode, Opens by itself
 
-- Settings > Car mode, Opens by itself in the car: opened a new screen or dialog
+- Settings > Car mode, Opens by itself: opened a new screen or dialog
 
 ![Settings > Make it yours](shots/021-settings-make-it-yours.png)  
 Settings > Make it yours
@@ -121,26 +121,19 @@ Settings > Your data
 
 - Settings > Your data: opened a new screen or dialog
 
-![Settings > Recycle bin](shots/027-settings-recycle-bin.png)  
-Settings > Recycle bin
+![Settings > Privacy and security](shots/027-settings-privacy-and-security.png)  
+Settings > Privacy and security
 
-- Settings > Recycle bin: opened a new screen or dialog
+- Settings > Privacy and security: opened a new screen or dialog
 
-![Settings > About Recycle bin](shots/028-settings-about-recycle-bin.png)  
-Settings > About Recycle bin
-
-- Settings > About Recycle bin: opened a new screen or dialog
-
-- Settings > Privacy and security: opened another app (com.google.android.apps.nexuslauncher)
-
-![Settings > Advanced](shots/029-settings-advanced.png)  
+![Settings > Advanced](shots/028-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/030-settings-about.png)  
+![Settings > About](shots/029-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen or dialog
@@ -149,23 +142,23 @@ Settings > About
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["Google sdk_gphone64_x86_64", "dev_uoFHgRkR.", "on", null]], "records": {}}
+- first install, after the Plenty Connect app: {"devices": [["Google sdk_gphone64_x86_64", "dev_Ywein8Hk.", "on", null]], "records": {}}
 
-![reinstalled: first open 1](shots/031-reinstalled-first-open-1.png)  
+![reinstalled: first open 1](shots/030-reinstalled-first-open-1.png)  
 reinstalled: first open 1
 
-![reinstalled: first open 2](shots/032-reinstalled-first-open-2.png)  
+![reinstalled: first open 2](shots/031-reinstalled-first-open-2.png)  
 reinstalled: first open 2
 
-![reinstalled: first open 3](shots/033-reinstalled-first-open-3.png)  
+![reinstalled: first open 3](shots/032-reinstalled-first-open-3.png)  
 reinstalled: first open 3
 
-![reinstalled: after Use Plenty Connect](shots/034-reinstalled-after-use-plenty-connect.png)  
+![reinstalled: after Use Plenty Connect](shots/033-reinstalled-after-use-plenty-connect.png)  
 reinstalled: after Use Plenty Connect
 
-- uninstalled and installed again: {"devices": [["Google sdk_gphone64_x86_64", "dev_uoFHgRkR.", "removed", "dev_TV4fyQaBGxEI"], ["Google sdk_gphone64_x86_64", "dev_TV4fyQaB.", "on", null]], "records": {}}
+- uninstalled and installed again: {"devices": [["Google sdk_gphone64_x86_64", "dev_Ywein8Hk.", "removed", "dev_0R221DF5VHOS"], ["Google sdk_gphone64_x86_64", "dev_0R221DF5.", "on", null]], "records": {}}
 
-![reinstalled: main screen](shots/035-reinstalled-main-screen.png)  
+![reinstalled: main screen](shots/034-reinstalled-main-screen.png)  
 reinstalled: main screen
 # The test household
 
@@ -180,5 +173,5 @@ reinstalled: main screen
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.11.0 on port 8787, data in /tmp/household-URkB4O
+Plenty Connect 0.11.1 on port 8787, data in /tmp/household-yRnlOp
 ```
