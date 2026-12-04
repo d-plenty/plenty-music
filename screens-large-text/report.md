@@ -28,84 +28,84 @@ light: first open 6
 ![light: first open 7](shots/007-light-first-open-7.png)  
 light: first open 7
 
-![light: first open 8](shots/008-light-first-open-8.png)  
-light: first open 8
-
-![light: main screen](shots/009-light-main-screen.png)  
+![light: main screen](shots/008-light-main-screen.png)  
 light: main screen
 
-![light: tab Home, tab 1 of 4](shots/010-light-tab-home-tab-1-of-4.png)  
+![light: tab Home, tab 1 of 4](shots/009-light-tab-home-tab-1-of-4.png)  
 light: tab Home, tab 1 of 4
 
-![light: tab Search, tab 2 of 4](shots/011-light-tab-search-tab-2-of-4.png)  
+![light: tab Search, tab 2 of 4](shots/010-light-tab-search-tab-2-of-4.png)  
 light: tab Search, tab 2 of 4
 
-![light: tab Library, tab 3 of 4](shots/012-light-tab-library-tab-3-of-4.png)  
+![light: tab Library, tab 3 of 4](shots/011-light-tab-library-tab-3-of-4.png)  
 light: tab Library, tab 3 of 4
 
-![light: tab Library, tab 3 of 4: Liked songs, Playlist · 0 songs](shots/013-light-tab-library-tab-3-of-4-liked-songs-playlist-0-songs.png)  
+![light: tab Library, tab 3 of 4: Liked songs, Playlist · 0 songs](shots/012-light-tab-library-tab-3-of-4-liked-songs-playlist-0-songs.png)  
 light: tab Library, tab 3 of 4: Liked songs, Playlist · 0 songs
 
 - light: tab Library, tab 3 of 4: opened Liked songs, Playlist · 0 songs
 
-![light: tab Discover, tab 4 of 4](shots/014-light-tab-discover-tab-4-of-4.png)  
+![light: tab Discover, tab 4 of 4](shots/013-light-tab-discover-tab-4-of-4.png)  
 light: tab Discover, tab 4 of 4
 
-![light: top bar Your listening story](shots/015-light-top-bar-your-listening-story.png)  
+![light: top bar Your listening story](shots/014-light-top-bar-your-listening-story.png)  
 light: top bar Your listening story
 
-![light: top bar Listen: find out what's playing](shots/016-light-top-bar-listen-find-out-what-s-playing.png)  
+![light: top bar Listen: find out what's playing](shots/015-light-top-bar-listen-find-out-what-s-playing.png)  
 light: top bar Listen: find out what's playing
 
-![light: settings](shots/017-light-settings.png)  
+![light: settings](shots/016-light-settings.png)  
 light: settings
 
-![Settings > Music sources, 1 on](shots/018-settings-music-sources-1-on.png)  
+![Settings > Music sources, 1 on](shots/017-settings-music-sources-1-on.png)  
 Settings > Music sources, 1 on
 
 - Settings > Music sources, 1 on: opened a new screen or dialog
 
-![Settings > Sound, Flat on This phone](shots/019-settings-sound-flat-on-this-phone.png)  
+![Settings > Sound, Flat on This phone](shots/018-settings-sound-flat-on-this-phone.png)  
 Settings > Sound, Flat on This phone
 
 - Settings > Sound, Flat on This phone: opened a new screen or dialog
 
-![Settings > Streaming and downloads](shots/020-settings-streaming-and-downloads.png)  
+![Settings > Streaming and downloads](shots/019-settings-streaming-and-downloads.png)  
 Settings > Streaming and downloads
 
 - Settings > Streaming and downloads: opened a new screen or dialog
 
-![Settings > Listen, Shazam](shots/021-settings-listen-shazam.png)  
+![Settings > Listen, Shazam](shots/020-settings-listen-shazam.png)  
 Settings > Listen, Shazam
 
 - Settings > Listen, Shazam: opened a new screen or dialog
 
-![Settings > Requests](shots/022-settings-requests.png)  
+![Settings > Requests](shots/021-settings-requests.png)  
 Settings > Requests
 
 - Settings > Requests: opened a new screen or dialog
 
-![Settings > Speakers](shots/023-settings-speakers.png)  
+![Settings > Speakers](shots/022-settings-speakers.png)  
 Settings > Speakers
 
 - Settings > Speakers: opened a new screen or dialog
 
-![Settings > Car mode, Opens by itself](shots/024-settings-car-mode-opens-by-itself.png)  
+![Settings > Car mode, Opens by itself](shots/023-settings-car-mode-opens-by-itself.png)  
 Settings > Car mode, Opens by itself
 
 - Settings > Car mode, Opens by itself: opened a new screen or dialog
 
-![Settings > Make it yours](shots/025-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/024-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen or dialog
 
-![Settings > Accessibility](shots/026-settings-accessibility.png)  
+![Settings > Accessibility](shots/025-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen or dialog
 
-- Settings > Language and region: opened another app (com.google.android.apps.nexuslauncher)
+![Settings > Language and region](shots/026-settings-language-and-region.png)  
+Settings > Language and region
+
+- Settings > Language and region: opened a new screen or dialog
 
 - Settings > Notification settings: opened another app (com.android.settings)
 
