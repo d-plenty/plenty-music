@@ -2,7 +2,7 @@
 
 ## Problems
 
-- Nothing happened after tapping **Settings > Gapless playback**
+None found.
 
 ## light
 
@@ -51,11 +51,13 @@ light: tab Library, tab 3 of 4: Liked songs, Playlist · 0 songs
 ![light: tab Discover, tab 4 of 4](shots/014-light-tab-discover-tab-4-of-4.png)  
 light: tab Discover, tab 4 of 4
 
-![light: top bar Your listening story](shots/015-light-top-bar-your-listening-story.png)  
-light: top bar Your listening story
+![light: tab Discover, tab 4 of 4: Liked songs, Playlist · 0 songs](shots/015-light-tab-discover-tab-4-of-4-liked-songs-playlist-0-songs.png)  
+light: tab Discover, tab 4 of 4: Liked songs, Playlist · 0 songs
 
-![light: top bar Listen: find out what's playing](shots/016-light-top-bar-listen-find-out-what-s-playing.png)  
-light: top bar Listen: find out what's playing
+- light: tab Discover, tab 4 of 4: opened Liked songs, Playlist · 0 songs
+
+![light: top bar New playlist](shots/016-light-top-bar-new-playlist.png)  
+light: top bar New playlist
 
 ![light: settings](shots/017-light-settings.png)  
 light: settings
@@ -65,185 +67,71 @@ Settings > Music sources, 1 on
 
 - Settings > Music sources, 1 on: opened a new screen or dialog
 
-![Settings > Sound, Flat on This phone](shots/019-settings-sound-flat-on-this-phone.png)  
-Settings > Sound, Flat on This phone
-
-- Settings > Sound, Flat on This phone: opened a new screen or dialog
-
-- Settings > Equaliser: changed something on the page
-
-![Settings > Equaliser (changed)](shots/020-settings-equaliser-changed.png)  
-Settings > Equaliser (changed)
-
-![Settings > About Equaliser](shots/021-settings-about-equaliser.png)  
-Settings > About Equaliser
-
-- Settings > About Equaliser: opened a new screen or dialog
-
-![Settings > This phone, Flat](shots/022-settings-this-phone-flat.png)  
-Settings > This phone, Flat
-
-- Settings > This phone, Flat: opened a new screen or dialog
-
-![Settings > About This phone](shots/023-settings-about-this-phone.png)  
-Settings > About This phone
-
-- Settings > About This phone: opened a new screen or dialog
-
-- Settings > Gapless playback: **nothing happened**
-
-![Settings > About Gapless playback](shots/024-settings-about-gapless-playback.png)  
-Settings > About Gapless playback
-
-- Settings > About Gapless playback: opened a new screen or dialog
-
-![Settings > Volume levelling, By album](shots/025-settings-volume-levelling-by-album.png)  
-Settings > Volume levelling, By album
-
-- Settings > Volume levelling, By album: opened a new screen or dialog
-
-![Settings > About Volume levelling](shots/026-settings-about-volume-levelling.png)  
-Settings > About Volume levelling
-
-- Settings > About Volume levelling: opened a new screen or dialog
-
-- Settings > Keep the screen on with lyrics: changed something on the page
-
-![Settings > Keep the screen on with lyrics (changed)](shots/027-settings-keep-the-screen-on-with-lyrics-changed.png)  
-Settings > Keep the screen on with lyrics (changed)
-
 
 ## dark
 
 
-![dark: first open 1](shots/028-dark-first-open-1.png)  
+![dark: first open 1](shots/019-dark-first-open-1.png)  
 dark: first open 1
 
-![dark: first open 2](shots/029-dark-first-open-2.png)  
+![dark: first open 2](shots/020-dark-first-open-2.png)  
 dark: first open 2
 
-![dark: first open 3](shots/030-dark-first-open-3.png)  
+![dark: first open 3](shots/021-dark-first-open-3.png)  
 dark: first open 3
 
-![dark: first open 4](shots/031-dark-first-open-4.png)  
+![dark: first open 4](shots/022-dark-first-open-4.png)  
 dark: first open 4
 
-![dark: main screen](shots/032-dark-main-screen.png)  
+![dark: first open 5](shots/023-dark-first-open-5.png)  
+dark: first open 5
+
+![dark: first open 6](shots/024-dark-first-open-6.png)  
+dark: first open 6
+
+![dark: first open 7](shots/025-dark-first-open-7.png)  
+dark: first open 7
+
+![dark: first open 8](shots/026-dark-first-open-8.png)  
+dark: first open 8
+
+![dark: main screen](shots/027-dark-main-screen.png)  
 dark: main screen
 
-![dark: tab Home, tab 1 of 4](shots/033-dark-tab-home-tab-1-of-4.png)  
+![dark: tab Home, tab 1 of 4](shots/028-dark-tab-home-tab-1-of-4.png)  
 dark: tab Home, tab 1 of 4
 
-![dark: tab Search, tab 2 of 4](shots/034-dark-tab-search-tab-2-of-4.png)  
+![dark: tab Search, tab 2 of 4](shots/029-dark-tab-search-tab-2-of-4.png)  
 dark: tab Search, tab 2 of 4
 
-![dark: tab Library, tab 3 of 4](shots/035-dark-tab-library-tab-3-of-4.png)  
+![dark: tab Library, tab 3 of 4](shots/030-dark-tab-library-tab-3-of-4.png)  
 dark: tab Library, tab 3 of 4
 
-![dark: tab Library, tab 3 of 4: Liked songs, Playlist · 0 songs](shots/036-dark-tab-library-tab-3-of-4-liked-songs-playlist-0-songs.png)  
+![dark: tab Library, tab 3 of 4: Liked songs, Playlist · 0 songs](shots/031-dark-tab-library-tab-3-of-4-liked-songs-playlist-0-songs.png)  
 dark: tab Library, tab 3 of 4: Liked songs, Playlist · 0 songs
 
 - dark: tab Library, tab 3 of 4: opened Liked songs, Playlist · 0 songs
 
-![dark: tab Discover, tab 4 of 4](shots/037-dark-tab-discover-tab-4-of-4.png)  
+![dark: tab Discover, tab 4 of 4](shots/032-dark-tab-discover-tab-4-of-4.png)  
 dark: tab Discover, tab 4 of 4
 
-![dark: top bar Your listening story](shots/038-dark-top-bar-your-listening-story.png)  
+![dark: top bar Your listening story](shots/033-dark-top-bar-your-listening-story.png)  
 dark: top bar Your listening story
 
-![dark: top bar Listen: find out what's playing](shots/039-dark-top-bar-listen-find-out-what-s-playing.png)  
+![dark: top bar Listen: find out what's playing](shots/034-dark-top-bar-listen-find-out-what-s-playing.png)  
 dark: top bar Listen: find out what's playing
 
-![dark: settings](shots/040-dark-settings.png)  
+![dark: settings](shots/035-dark-settings.png)  
 dark: settings
 
-![Settings > Music sources, 1 on](shots/041-settings-music-sources-1-on.png)  
+![Settings > Music sources, 1 on](shots/036-settings-music-sources-1-on.png)  
 Settings > Music sources, 1 on
 
 - Settings > Music sources, 1 on: opened a new screen or dialog
-
-![Settings > Sound, Flat on This phone](shots/042-settings-sound-flat-on-this-phone.png)  
-Settings > Sound, Flat on This phone
-
-- Settings > Sound, Flat on This phone: opened a new screen or dialog
-
-![Settings > Streaming and downloads](shots/043-settings-streaming-and-downloads.png)  
-Settings > Streaming and downloads
-
-- Settings > Streaming and downloads: opened a new screen or dialog
-
-![Settings > Listen, Shazam](shots/044-settings-listen-shazam.png)  
-Settings > Listen, Shazam
-
-- Settings > Listen, Shazam: opened a new screen or dialog
-
-![Settings > Requests](shots/045-settings-requests.png)  
-Settings > Requests
-
-- Settings > Requests: opened a new screen or dialog
-
-![Settings > Speakers](shots/046-settings-speakers.png)  
-Settings > Speakers
-
-- Settings > Speakers: opened a new screen or dialog
-
-![Settings > Car mode, Opens by itself](shots/047-settings-car-mode-opens-by-itself.png)  
-Settings > Car mode, Opens by itself
-
-- Settings > Car mode, Opens by itself: opened a new screen or dialog
-
-![Settings > Make it yours](shots/048-settings-make-it-yours.png)  
-Settings > Make it yours
-
-- Settings > Make it yours: opened a new screen or dialog
-
-![Settings > Accessibility](shots/049-settings-accessibility.png)  
-Settings > Accessibility
-
-- Settings > Accessibility: opened a new screen or dialog
-
-![Settings > Language and region](shots/050-settings-language-and-region.png)  
-Settings > Language and region
-
-- Settings > Language and region: opened a new screen or dialog
-
-- Settings > Notification settings: opened another app (com.android.settings)
-
-![Settings > About Notification settings](shots/051-settings-about-notification-settings.png)  
-Settings > About Notification settings
-
-- Settings > About Notification settings: opened a new screen or dialog
-
-![Settings > Plenty Connect](shots/052-settings-plenty-connect.png)  
-Settings > Plenty Connect
-
-- Settings > Plenty Connect: opened a new screen or dialog
-
-![Settings > Your data](shots/053-settings-your-data.png)  
-Settings > Your data
-
-- Settings > Your data: opened a new screen or dialog
-
-![Settings > Privacy and security](shots/054-settings-privacy-and-security.png)  
-Settings > Privacy and security
-
-- Settings > Privacy and security: opened a new screen or dialog
-
-![Settings > Advanced](shots/055-settings-advanced.png)  
-Settings > Advanced
-
-- Settings > Advanced: opened a new screen or dialog
-
-- Settings > Help: opened another app (com.android.chrome)
-
-![Settings > About](shots/056-settings-about.png)  
-Settings > About
-
-- Settings > About: opened a new screen or dialog
 
 
 ## The icon on the home screen
 
 
-![app drawer](shots/057-app-drawer.png)  
+![app drawer](shots/037-app-drawer.png)  
 app drawer
