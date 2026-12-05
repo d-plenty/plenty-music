@@ -7,202 +7,220 @@ None found.
 ## light
 
 
-![light: first open 1](shots/001-light-first-open-1.png)  
-light: first open 1
-
-![light: first open 2](shots/002-light-first-open-2.png)  
-light: first open 2
-
-![light: first open 3](shots/003-light-first-open-3.png)  
-light: first open 3
-
-![light: first open 4](shots/004-light-first-open-4.png)  
-light: first open 4
-
-![light: first open 5](shots/005-light-first-open-5.png)  
-light: first open 5
-
-![light: first open 6](shots/006-light-first-open-6.png)  
-light: first open 6
-
-![light: first open 7](shots/007-light-first-open-7.png)  
-light: first open 7
-
-![light: first open 8](shots/008-light-first-open-8.png)  
-light: first open 8
-
-![light: main screen](shots/009-light-main-screen.png)  
+![light: main screen](shots/001-light-main-screen.png)  
 light: main screen
 
-![light: tab Home, tab 1 of 4](shots/010-light-tab-home-tab-1-of-4.png)  
-light: tab Home, tab 1 of 4
+![light: tab Let's start](shots/002-light-tab-let-s-start.png)  
+light: tab Let's start
 
-![light: tab Search, tab 2 of 4](shots/011-light-tab-search-tab-2-of-4.png)  
-light: tab Search, tab 2 of 4
-
-![light: tab Library, tab 3 of 4](shots/012-light-tab-library-tab-3-of-4.png)  
-light: tab Library, tab 3 of 4
-
-![light: tab Discover, tab 4 of 4](shots/013-light-tab-discover-tab-4-of-4.png)  
-light: tab Discover, tab 4 of 4
-
-![light: top bar Your listening story](shots/014-light-top-bar-your-listening-story.png)  
-light: top bar Your listening story
-
-![light: top bar Listen: find out what's playing](shots/015-light-top-bar-listen-find-out-what-s-playing.png)  
-light: top bar Listen: find out what's playing
-
-![light: settings](shots/016-light-settings.png)  
+![light: settings](shots/003-light-settings.png)  
 light: settings
 
-![Settings > Music sources, 1 on](shots/017-settings-music-sources-1-on.png)  
+![Settings > Music sources, 1 on](shots/004-settings-music-sources-1-on.png)  
 Settings > Music sources, 1 on
 
 - Settings > Music sources, 1 on: opened a new screen or dialog
+
+![Settings > Sound, Flat on This phone](shots/005-settings-sound-flat-on-this-phone.png)  
+Settings > Sound, Flat on This phone
+
+- Settings > Sound, Flat on This phone: opened a new screen or dialog
+
+![Settings > Streaming and downloads](shots/006-settings-streaming-and-downloads.png)  
+Settings > Streaming and downloads
+
+- Settings > Streaming and downloads: opened a new screen or dialog
+
+![Settings > Listen, Shazam](shots/007-settings-listen-shazam.png)  
+Settings > Listen, Shazam
+
+- Settings > Listen, Shazam: opened a new screen or dialog
+
+![Settings > Requests](shots/008-settings-requests.png)  
+Settings > Requests
+
+- Settings > Requests: opened a new screen or dialog
+
+![Settings > Speakers](shots/009-settings-speakers.png)  
+Settings > Speakers
+
+- Settings > Speakers: opened a new screen or dialog
+
+![Settings > Car mode, Opens by itself](shots/010-settings-car-mode-opens-by-itself.png)  
+Settings > Car mode, Opens by itself
+
+- Settings > Car mode, Opens by itself: opened a new screen or dialog
+
+![Settings > Make it yours](shots/011-settings-make-it-yours.png)  
+Settings > Make it yours
+
+- Settings > Make it yours: opened a new screen or dialog
+
+![Settings > Accessibility](shots/012-settings-accessibility.png)  
+Settings > Accessibility
+
+- Settings > Accessibility: opened a new screen or dialog
+
+![Settings > Language and region](shots/013-settings-language-and-region.png)  
+Settings > Language and region
+
+- Settings > Language and region: opened a new screen or dialog
+
+- Settings > Notification settings: opened another app (com.android.settings)
+
+![Settings > About Notification settings](shots/014-settings-about-notification-settings.png)  
+Settings > About Notification settings
+
+- Settings > About Notification settings: opened a new screen or dialog
+
+![Settings > Plenty Connect](shots/015-settings-plenty-connect.png)  
+Settings > Plenty Connect
+
+- Settings > Plenty Connect: opened a new screen or dialog
+
+- Settings > Your data: opened another app (com.android.chrome)
+
+![Settings > Privacy and security](shots/016-settings-privacy-and-security.png)  
+Settings > Privacy and security
+
+- Settings > Privacy and security: opened a new screen or dialog
+
+![Settings > Advanced](shots/017-settings-advanced.png)  
+Settings > Advanced
+
+- Settings > Advanced: opened a new screen or dialog
+
+- Settings > Help: opened another app (com.android.chrome)
+
+![Settings > About](shots/018-settings-about.png)  
+Settings > About
+
+- Settings > About: opened a new screen or dialog
 
 
 ## dark
 
 
-![dark: first open 1](shots/018-dark-first-open-1.png)  
+![dark: first open 1](shots/019-dark-first-open-1.png)  
 dark: first open 1
 
-![dark: first open 2](shots/019-dark-first-open-2.png)  
+![dark: first open 2](shots/020-dark-first-open-2.png)  
 dark: first open 2
 
-![dark: first open 3](shots/020-dark-first-open-3.png)  
+![dark: first open 3](shots/021-dark-first-open-3.png)  
 dark: first open 3
 
-![dark: first open 4](shots/021-dark-first-open-4.png)  
+![dark: first open 4](shots/022-dark-first-open-4.png)  
 dark: first open 4
 
-![dark: main screen](shots/022-dark-main-screen.png)  
+![dark: main screen](shots/023-dark-main-screen.png)  
 dark: main screen
 
-![dark: tab Home, tab 1 of 4](shots/023-dark-tab-home-tab-1-of-4.png)  
+![dark: tab Home, tab 1 of 4](shots/024-dark-tab-home-tab-1-of-4.png)  
 dark: tab Home, tab 1 of 4
 
-![dark: tab Search, tab 2 of 4](shots/024-dark-tab-search-tab-2-of-4.png)  
+![dark: tab Search, tab 2 of 4](shots/025-dark-tab-search-tab-2-of-4.png)  
 dark: tab Search, tab 2 of 4
 
-![dark: tab Library, tab 3 of 4](shots/025-dark-tab-library-tab-3-of-4.png)  
+![dark: tab Library, tab 3 of 4](shots/026-dark-tab-library-tab-3-of-4.png)  
 dark: tab Library, tab 3 of 4
 
-![dark: tab Discover, tab 4 of 4](shots/026-dark-tab-discover-tab-4-of-4.png)  
+![dark: tab Discover, tab 4 of 4](shots/027-dark-tab-discover-tab-4-of-4.png)  
 dark: tab Discover, tab 4 of 4
 
-![dark: top bar Your listening story](shots/027-dark-top-bar-your-listening-story.png)  
+![dark: top bar Your listening story](shots/028-dark-top-bar-your-listening-story.png)  
 dark: top bar Your listening story
 
-![dark: top bar Listen: find out what's playing](shots/028-dark-top-bar-listen-find-out-what-s-playing.png)  
+![dark: top bar Listen: find out what's playing](shots/029-dark-top-bar-listen-find-out-what-s-playing.png)  
 dark: top bar Listen: find out what's playing
 
-![dark: settings](shots/029-dark-settings.png)  
+![dark: settings](shots/030-dark-settings.png)  
 dark: settings
 
-![Settings > Music sources, 1 on](shots/030-settings-music-sources-1-on.png)  
+![Settings > Music sources, 1 on](shots/031-settings-music-sources-1-on.png)  
 Settings > Music sources, 1 on
 
 - Settings > Music sources, 1 on: opened a new screen or dialog
 
-![Settings > Sound, Flat on This phone](shots/031-settings-sound-flat-on-this-phone.png)  
+![Settings > Sound, Flat on This phone](shots/032-settings-sound-flat-on-this-phone.png)  
 Settings > Sound, Flat on This phone
 
 - Settings > Sound, Flat on This phone: opened a new screen or dialog
 
-![Settings > Streaming and downloads](shots/032-settings-streaming-and-downloads.png)  
+![Settings > Streaming and downloads](shots/033-settings-streaming-and-downloads.png)  
 Settings > Streaming and downloads
 
 - Settings > Streaming and downloads: opened a new screen or dialog
 
-![Settings > Listen, Shazam](shots/033-settings-listen-shazam.png)  
+![Settings > Listen, Shazam](shots/034-settings-listen-shazam.png)  
 Settings > Listen, Shazam
 
 - Settings > Listen, Shazam: opened a new screen or dialog
 
-- Settings > Apple Music: changed something on the page
+![Settings > Requests](shots/035-settings-requests.png)  
+Settings > Requests
 
-![Settings > Apple Music (changed)](shots/034-settings-apple-music-changed.png)  
-Settings > Apple Music (changed)
+- Settings > Requests: opened a new screen or dialog
 
-- Settings > Spotify: changed something on the page
+![Settings > Speakers](shots/036-settings-speakers.png)  
+Settings > Speakers
 
-![Settings > Spotify (changed)](shots/035-settings-spotify-changed.png)  
-Settings > Spotify (changed)
+- Settings > Speakers: opened a new screen or dialog
 
-- Settings > YouTube Music: changed something on the page
+![Settings > Car mode, Opens by itself](shots/037-settings-car-mode-opens-by-itself.png)  
+Settings > Car mode, Opens by itself
 
-![Settings > YouTube Music (changed)](shots/036-settings-youtube-music-changed.png)  
-Settings > YouTube Music (changed)
+- Settings > Car mode, Opens by itself: opened a new screen or dialog
 
-- Settings > Qobuz: changed something on the page
+![Settings > Make it yours](shots/038-settings-make-it-yours.png)  
+Settings > Make it yours
 
-![Settings > Qobuz (changed)](shots/037-settings-qobuz-changed.png)  
-Settings > Qobuz (changed)
+- Settings > Make it yours: opened a new screen or dialog
 
-- Settings > Tidal: changed something on the page
+![Settings > Accessibility](shots/039-settings-accessibility.png)  
+Settings > Accessibility
 
-![Settings > Tidal (changed)](shots/038-settings-tidal-changed.png)  
-Settings > Tidal (changed)
+- Settings > Accessibility: opened a new screen or dialog
 
-- Settings > Deezer: changed something on the page
+![Settings > Language and region](shots/040-settings-language-and-region.png)  
+Settings > Language and region
 
-![Settings > Deezer (changed)](shots/039-settings-deezer-changed.png)  
-Settings > Deezer (changed)
+- Settings > Language and region: opened a new screen or dialog
 
-- Settings > Amazon Music: changed something on the page
+- Settings > Notification settings: opened another app (com.android.settings)
 
-![Settings > Amazon Music (changed)](shots/040-settings-amazon-music-changed.png)  
-Settings > Amazon Music (changed)
+![Settings > About Notification settings](shots/041-settings-about-notification-settings.png)  
+Settings > About Notification settings
 
-- Settings > SoundCloud: changed something on the page
+- Settings > About Notification settings: opened a new screen or dialog
 
-![Settings > SoundCloud (changed)](shots/041-settings-soundcloud-changed.png)  
-Settings > SoundCloud (changed)
+![Settings > Plenty Connect](shots/042-settings-plenty-connect.png)  
+Settings > Plenty Connect
 
-- Settings > Bandcamp: changed something on the page
+- Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Bandcamp (changed)](shots/042-settings-bandcamp-changed.png)  
-Settings > Bandcamp (changed)
+- Settings > Your data: opened another app (com.android.chrome)
 
-![Settings > Song finder, Shazam](shots/043-settings-song-finder-shazam.png)  
-Settings > Song finder, Shazam
+![Settings > Privacy and security](shots/043-settings-privacy-and-security.png)  
+Settings > Privacy and security
 
-- Settings > Song finder, Shazam: opened a new screen or dialog
+- Settings > Privacy and security: opened a new screen or dialog
 
-![Settings > About Song finder](shots/044-settings-about-song-finder.png)  
-Settings > About Song finder
+![Settings > Advanced](shots/044-settings-advanced.png)  
+Settings > Advanced
 
-- Settings > About Song finder: opened a new screen or dialog
+- Settings > Advanced: opened a new screen or dialog
 
-![Settings > Odesli key, Not set](shots/045-settings-odesli-key-not-set.png)  
-Settings > Odesli key, Not set
+- Settings > Help: opened another app (com.android.chrome)
 
-- Settings > Odesli key, Not set: opened a new screen or dialog
+![Settings > About](shots/045-settings-about.png)  
+Settings > About
 
-![Settings > About Odesli key](shots/046-settings-about-odesli-key.png)  
-Settings > About Odesli key
-
-- Settings > About Odesli key: opened a new screen or dialog
-
-- Settings > Keep a list of finds: changed something on the page
-
-![Settings > Keep a list of finds (changed)](shots/047-settings-keep-a-list-of-finds-changed.png)  
-Settings > Keep a list of finds (changed)
-
-- Settings > Save with no internet: changed something on the page
-
-![Settings > Save with no internet (changed)](shots/048-settings-save-with-no-internet-changed.png)  
-Settings > Save with no internet (changed)
-
-![Settings > About Save with no internet](shots/049-settings-about-save-with-no-internet.png)  
-Settings > About Save with no internet
-
-- Settings > About Save with no internet: opened a new screen or dialog
+- Settings > About: opened a new screen or dialog
 
 
 ## The icon on the home screen
 
 
-![app drawer](shots/050-app-drawer.png)  
+![app drawer](shots/046-app-drawer.png)  
 app drawer
