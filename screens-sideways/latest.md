@@ -1,19 +1,15 @@
 # screens-sideways: cancelled
 
-- commit: 94bce5522cd71fdb16877cb692d05ce5ffed222e
+- commit: bc74b176206366c5a3387b87c9e8f80b7e576be1
 - ref: main
-- run: https://github.com/plentysoftware/plenty-music/actions/runs/47527000574
-- time: 2026-12-05T13:57:19Z
+- run: https://github.com/plentysoftware/plenty-music/actions/runs/47527775763
+- time: 2026-12-05T14:12:17Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/TabLayout.kt:8:5 'fun setOnTabSelectedListener(p0: TabLayout.OnTabSelectedListener?): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/View.kt:55:29 'static field FLAG_IGNORE_GLOBAL_SETTING: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/View.kt:68:19 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/View.kt:70:19 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/Constants.kt:665:48 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/Constants.kt:699:62 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/Constants.kt:699:65 'static field PROTOCOL_SKYPE: Int' is deprecated. Deprecated in Java.
@@ -99,6 +95,10 @@ w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/ma
 w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:357:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:417:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
 
+> Task :app:processFossDebugResources
+> Task :app:validateSigningFossDebug
+> Task :app:writeFossDebugAppMetadata
+> Task :app:writeFossDebugSigningConfigVersions
 > Task :plenty-apps:commons:compileDebugJavaWithJavac
 > Task :plenty-apps:commons:compressDebugJavaRes
 > Task :plenty-apps:commons:bundleLibCompileToJarDebug
@@ -117,7 +117,7 @@ w: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/org/pl
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796478594691.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796479260472.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-music/plenty-music/build/reports/problems/problems-report.html
 
@@ -127,7 +127,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 3m 54s
+BUILD SUCCESSFUL in 3m 24s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 ```
