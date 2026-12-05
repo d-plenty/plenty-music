@@ -70,64 +70,67 @@ Settings > Requests
 
 - Settings > Requests: opened a new screen or dialog
 
-- Settings > Speakers and Music Assistant: opened another app (com.google.android.apps.nexuslauncher)
+![Settings > Speakers and Music Assistant](shots/018-settings-speakers-and-music-assistant.png)  
+Settings > Speakers and Music Assistant
+
+- Settings > Speakers and Music Assistant: opened a new screen or dialog
 
 
 ## dark
 
 
-![dark: first open 1](shots/018-dark-first-open-1.png)  
+![dark: first open 1](shots/019-dark-first-open-1.png)  
 dark: first open 1
 
-![dark: first open 2](shots/019-dark-first-open-2.png)  
+![dark: first open 2](shots/020-dark-first-open-2.png)  
 dark: first open 2
 
-![dark: first open 3](shots/020-dark-first-open-3.png)  
+![dark: first open 3](shots/021-dark-first-open-3.png)  
 dark: first open 3
 
-![dark: first open 4](shots/021-dark-first-open-4.png)  
+![dark: first open 4](shots/022-dark-first-open-4.png)  
 dark: first open 4
 
-![dark: main screen](shots/022-dark-main-screen.png)  
+![dark: main screen](shots/023-dark-main-screen.png)  
 dark: main screen
 
-![dark: top bar Listen: find out what's playing](shots/023-dark-top-bar-listen-find-out-what-s-playing.png)  
+![dark: top bar Listen: find out what's playing](shots/024-dark-top-bar-listen-find-out-what-s-playing.png)  
 dark: top bar Listen: find out what's playing
 
-![dark: settings](shots/024-dark-settings.png)  
+![dark: settings](shots/025-dark-settings.png)  
 dark: settings
 
-![Settings > Music sources, 1 on](shots/025-settings-music-sources-1-on.png)  
+![Settings > Music sources, 1 on](shots/026-settings-music-sources-1-on.png)  
 Settings > Music sources, 1 on
 
 - Settings > Music sources, 1 on: opened a new screen or dialog
 
-![Settings > Home and Library, Opens on Home](shots/026-settings-home-and-library-opens-on-home.png)  
+![Settings > Home and Library, Opens on Home](shots/027-settings-home-and-library-opens-on-home.png)  
 Settings > Home and Library, Opens on Home
 
 - Settings > Home and Library, Opens on Home: opened a new screen or dialog
 
-![Settings > Sound, Flat on This phone](shots/027-settings-sound-flat-on-this-phone.png)  
+![Settings > Sound, Flat on This phone](shots/028-settings-sound-flat-on-this-phone.png)  
 Settings > Sound, Flat on This phone
 
 - Settings > Sound, Flat on This phone: opened a new screen or dialog
 
-![Settings > Streaming and downloads](shots/028-settings-streaming-and-downloads.png)  
+![Settings > Streaming and downloads](shots/029-settings-streaming-and-downloads.png)  
 Settings > Streaming and downloads
 
 - Settings > Streaming and downloads: opened a new screen or dialog
 
-![Settings > Listen, Shazam](shots/029-settings-listen-shazam.png)  
+![Settings > Listen, Shazam](shots/030-settings-listen-shazam.png)  
 Settings > Listen, Shazam
 
 - Settings > Listen, Shazam: opened a new screen or dialog
 
-![Settings > Requests](shots/030-settings-requests.png)  
+![Settings > Requests](shots/031-settings-requests.png)  
 Settings > Requests
 
 - Settings > Requests: opened a new screen or dialog
 
-![Settings > Speakers and Music Assistant](shots/031-settings-speakers-and-music-assistant.png)  
+![Settings > Speakers and Music Assistant](shots/032-settings-speakers-and-music-assistant.png)  
 Settings > Speakers and Music Assistant
 
 - Settings > Speakers and Music Assistant: opened a new screen or dialog
@@ -136,5 +139,5 @@ Settings > Speakers and Music Assistant
 ## The icon on the home screen
 
 
-![app drawer](shots/032-app-drawer.png)  
+![app drawer](shots/033-app-drawer.png)  
 app drawer
