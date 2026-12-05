@@ -1,9 +1,9 @@
 # music-checks: success
 
-- commit: 02f3bf09208fec1d2db7f30ed0541275a7b5eb82
+- commit: 4ba56b5476e48ae35bb542adbce42f4826fdb980
 - ref: main
-- run: https://github.com/plentysoftware/plenty-music/actions/runs/47529182311
-- time: 2026-12-05T14:23:04Z
+- run: https://github.com/plentysoftware/plenty-music/actions/runs/47531268621
+- time: 2026-12-05T14:44:37Z
 
 ## Errors
 ```
@@ -83,7 +83,7 @@ w: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/org/pl
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796479986302.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796481289507.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-music/plenty-music/build/reports/problems/problems-report.html
 
@@ -93,7 +93,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 2s
+BUILD SUCCESSFUL in 2m 37s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 # Music checks: org.plentysoftware.music.debug
@@ -112,22 +112,22 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 - ALAC (M4A): plays.
 - Ogg Vorbis: plays.
 - Opus: plays.
-**Problem:** AC-3: 'Tone AC3' isn't in the library.
-**Problem:** Matroska audio: 'Tone MKA' isn't in the library.
+- AC-3: plays.
+- Matroska audio: plays.
 
 ## Listen while music plays
 
-**Problem:** The Listen button isn't in the top bar.
+- Listen started with music playing (player was PLAYING) and the app stayed open.
 
 ## Offline mode
 
-**Problem:** Library's Offline switch wasn't found.
+- Offline mode shows its banner, and songs on this phone are still there.
 
 ## Pinning
 
-**Problem:** The album page has no Pin to Home button.
+- Pinned the album, and Home shows it.
 - Home sections move up and down.
 
 - No wrong-thread player use in the log.
-5 problems
+0 problems
 ```

@@ -2,11 +2,7 @@
 
 ## Problems
 
-- AC-3: 'Tone AC3' isn't in the library.
-- Matroska audio: 'Tone MKA' isn't in the library.
-- The Listen button isn't in the top bar.
-- Library's Offline switch wasn't found.
-- The album page has no Pin to Home button.
+None found.
 
 # Music checks: org.plentysoftware.music.debug
 
@@ -43,29 +39,38 @@ Library: Songs
 
 - Opus: plays.
 
-**Problem:** AC-3: 'Tone AC3' isn't in the library.
+- AC-3: plays.
 
-**Problem:** Matroska audio: 'Tone MKA' isn't in the library.
+- Matroska audio: plays.
 
 
 ## Listen while music plays
 
 
-**Problem:** The Listen button isn't in the top bar.
+![Listen, started while music played (player was PLAYING)](shots/003-listen-started-while-music-played-player-was-playing.png)  
+Listen, started while music played (player was PLAYING)
+
+- Listen started with music playing (player was PLAYING) and the app stayed open.
 
 
 ## Offline mode
 
 
-**Problem:** Library's Offline switch wasn't found.
+![Offline mode on](shots/004-offline-mode-on.png)  
+Offline mode on
+
+- Offline mode shows its banner, and songs on this phone are still there.
 
 
 ## Pinning
 
 
-**Problem:** The album page has no Pin to Home button.
+![Home with a pin](shots/005-home-with-a-pin.png)  
+Home with a pin
 
-![Settings: Home and Library](shots/003-settings-home-and-library.png)  
+- Pinned the album, and Home shows it.
+
+![Settings: Home and Library](shots/006-settings-home-and-library.png)  
 Settings: Home and Library
 
 - Home sections move up and down.
