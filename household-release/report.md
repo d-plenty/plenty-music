@@ -144,7 +144,7 @@ Settings > About
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["Google sdk_gphone64_x86_64", "dev_2_caEtX-.", "on", null]], "records": {}}
+- first install, after the Plenty Connect app: {"devices": [["Google sdk_gphone64_x86_64", "dev_fN3NQZlD.", "on", null]], "records": {}}
 
 ![reinstalled: first open 1](shots/030-reinstalled-first-open-1.png)  
 reinstalled: first open 1
@@ -158,7 +158,7 @@ reinstalled: first open 3
 ![reinstalled: after Use Plenty Connect](shots/033-reinstalled-after-use-plenty-connect.png)  
 reinstalled: after Use Plenty Connect
 
-- uninstalled and installed again: {"devices": [["Google sdk_gphone64_x86_64", "dev_2_caEtX-.", "removed", "dev_25tAcSzu-FYB"], ["Google sdk_gphone64_x86_64", "dev_25tAcSzu.", "on", null]], "records": {}}
+- uninstalled and installed again: {"devices": [["Google sdk_gphone64_x86_64", "dev_fN3NQZlD.", "removed", "dev_NVu3wl-tCb6b"], ["Google sdk_gphone64_x86_64", "dev_NVu3wl-t.", "on", null]], "records": {}}
 
 ![reinstalled: main screen](shots/034-reinstalled-main-screen.png)  
 reinstalled: main screen
@@ -169,7 +169,7 @@ Plenty Connect page
 ![left Plenty Connect](shots/036-left-plenty-connect.png)  
 left Plenty Connect
 
-- left and joined again: {"devices": [["Google sdk_gphone64_x86_64", "dev_2_caEtX-.", "removed", "dev_25tAcSzu-FYB"], ["Google sdk_gphone64_x86_64", "dev_25tAcSzu.", "on", null]], "records": {}}
+- left and joined again: {"devices": [["Google sdk_gphone64_x86_64", "dev_fN3NQZlD.", "removed", "dev_NVu3wl-tCb6b"], ["Google sdk_gphone64_x86_64", "dev_NVu3wl-t.", "on", null]], "records": {}}
 # The test household
 
 - Declan (admin): the app on the emulator joins as him.
@@ -186,5 +186,5 @@ left Plenty Connect
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.15.0 on port 8787, data in /tmp/household-FRQMKA
+Plenty Connect 0.16.0 on port 8787, data in /tmp/household-3guDLI
 ```

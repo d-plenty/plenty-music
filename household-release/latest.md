@@ -1,9 +1,9 @@
 # household-release: success
 
-- commit: 761517b6dc56f88ef085dcad53e4d7c0438eb622
+- commit: 64363a8a3a15b27376bf7d7dacb7d800a36e47e1
 - ref: main
-- run: https://github.com/plentysoftware/plenty-music/actions/runs/47450318355
-- time: 2026-12-05T01:03:24Z
+- run: https://github.com/plentysoftware/plenty-music/actions/runs/47495652645
+- time: 2026-12-05T08:04:32Z
 
 ## Errors
 ```
@@ -57,8 +57,8 @@ w: file:///home/runner/work/plenty-music/plenty-music/.household/plenty-connect/
 > Task :plenty-apps:commons:mergeReleaseGeneratedProguardFiles
 > Task :plenty-apps:commons:exportReleaseConsumerProguardFiles
 > Task :plenty-apps:commons:compressReleaseJavaRes
-> Task :plenty-apps:commons:bundleLibRuntimeToJarRelease
 > Task :plenty-apps:commons:bundleLibCompileToJarRelease
+> Task :plenty-apps:commons:bundleLibRuntimeToJarRelease
 
 > Task :app:compileFossReleaseKotlin
 w: file:///home/runner/work/plenty-music/plenty-music/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/SignInActivity.kt:35:50 Unnecessary non-null assertion (!!) on a non-null receiver of type 'String'.
@@ -75,7 +75,7 @@ w: file:///home/runner/work/plenty-music/plenty-music/.household/plenty-connect/
 > Task :app:packageFossRelease
 > Task :app:createFossReleaseApkListingFileRedirect
 > Task :app:assembleFossRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796431736508.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796457081611.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-music/plenty-music/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -85,7 +85,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 3m 44s
+BUILD SUCCESSFUL in 2m 55s
 69 actionable tasks: 69 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 /home/runner/work/plenty-music/plenty-music/.household/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
@@ -126,8 +126,8 @@ Screen: normal, 1080x2400
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["Google sdk_gphone64_x86_64", "dev_2_caEtX-.", "on", null]], "records": {}}
-- uninstalled and installed again: {"devices": [["Google sdk_gphone64_x86_64", "dev_2_caEtX-.", "removed", "dev_25tAcSzu-FYB"], ["Google sdk_gphone64_x86_64", "dev_25tAcSzu.", "on", null]], "records": {}}
-- left and joined again: {"devices": [["Google sdk_gphone64_x86_64", "dev_2_caEtX-.", "removed", "dev_25tAcSzu-FYB"], ["Google sdk_gphone64_x86_64", "dev_25tAcSzu.", "on", null]], "records": {}}
+- first install, after the Plenty Connect app: {"devices": [["Google sdk_gphone64_x86_64", "dev_fN3NQZlD.", "on", null]], "records": {}}
+- uninstalled and installed again: {"devices": [["Google sdk_gphone64_x86_64", "dev_fN3NQZlD.", "removed", "dev_NVu3wl-tCb6b"], ["Google sdk_gphone64_x86_64", "dev_NVu3wl-t.", "on", null]], "records": {}}
+- left and joined again: {"devices": [["Google sdk_gphone64_x86_64", "dev_fN3NQZlD.", "removed", "dev_NVu3wl-tCb6b"], ["Google sdk_gphone64_x86_64", "dev_NVu3wl-t.", "on", null]], "records": {}}
 0 problems
 ```
