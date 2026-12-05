@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="org.plentysoftware.music.LyricsTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-05T14:02:49.957Z" hostname="runnervm5g69j" time="0.004">
+<testsuite name="org.plentysoftware.music.LyricsTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-05T14:31:14.672Z" hostname="runnervm5g69j" time="0.013">
   <properties/>
-  <testcase name="lrc" classname="org.plentysoftware.music.LyricsTest" time="0.004"/>
+  <testcase name="lrc" classname="org.plentysoftware.music.LyricsTest" time="0.013"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>
