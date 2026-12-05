@@ -1,9 +1,9 @@
 # screens-sideways: success
 
-- commit: 761517b6dc56f88ef085dcad53e4d7c0438eb622
+- commit: 64363a8a3a15b27376bf7d7dacb7d800a36e47e1
 - ref: main
-- run: https://github.com/plentysoftware/plenty-music/actions/runs/47450318009
-- time: 2026-12-05T00:27:05Z
+- run: https://github.com/plentysoftware/plenty-music/actions/runs/47495652372
+- time: 2026-12-05T08:32:15Z
 
 ## Errors
 ```
@@ -69,7 +69,7 @@ w: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/org/pl
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796429619112.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796458778167.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-music/plenty-music/build/reports/problems/problems-report.html
 
@@ -79,7 +79,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 34s
+BUILD SUCCESSFUL in 2m 10s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 
@@ -99,7 +99,7 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 - Settings > Notification settings: opened another app (com.android.settings)
 - Settings > About Notification settings: opened a new screen or dialog
 - Settings > Plenty Connect: opened a new screen or dialog
-- Settings > Your data: opened another app (com.google.android.apps.nexuslauncher)
+- Settings > Your data: opened a new screen or dialog
 - Settings > Privacy and security: opened a new screen or dialog
 - Settings > Advanced: opened a new screen or dialog
 - Settings > Help: opened another app (com.android.chrome)
