@@ -1,15 +1,18 @@
 # screens: success
 
-- commit: a902f336da70dd358b9b58c3e553e2484ee2b2b1
+- commit: 761517b6dc56f88ef085dcad53e4d7c0438eb622
 - ref: main
-- run: https://github.com/plentysoftware/plenty-music/actions/runs/47339472356
-- time: 2026-12-04T13:35:40Z
+- run: https://github.com/plentysoftware/plenty-music/actions/runs/47450318009
+- time: 2026-12-05T00:56:09Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:141:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:141:28 'static field PROTOCOL_AIM: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:142:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:142:28 'static field PROTOCOL_YAHOO: Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:143:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-music/plenty-music/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:143:28 'static field PROTOCOL_MSN: Int' is deprecated. Deprecated in Java.
@@ -69,7 +72,7 @@ w: file:///home/runner/work/plenty-music/plenty-music/app/src/main/kotlin/org/pl
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796390570916.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796430645539.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-music/plenty-music/build/reports/problems/problems-report.html
 
@@ -79,31 +82,28 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 6s
+BUILD SUCCESSFUL in 2m 9s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
+/home/runner/work/plenty-music/plenty-music/plenty-apps/tools/screens.py:284: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  tap(find(name) or n)          # change it back
+/home/runner/work/plenty-music/plenty-music/plenty-apps/tools/screens.py:284: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  tap(find(name) or n)          # change it back
 
 ## light
 
 - light: tab Library, tab 3 of 4: opened Liked songs, Playlist · 0 songs
 - Settings > Music sources, 1 on: opened a new screen or dialog
 - Settings > Sound, Flat on This phone: opened a new screen or dialog
-- Settings > Streaming and downloads: opened a new screen or dialog
-- Settings > Listen, Shazam: opened a new screen or dialog
-- Settings > Requests: opened a new screen or dialog
-- Settings > Speakers: opened a new screen or dialog
-- Settings > Car mode, Opens by itself: opened a new screen or dialog
-- Settings > Make it yours: opened a new screen or dialog
-- Settings > Accessibility: opened a new screen or dialog
-- Settings > Language and region: opened a new screen or dialog
-- Settings > Notification settings: opened another app (com.android.settings)
-- Settings > About Notification settings: opened a new screen or dialog
-- Settings > Plenty Connect: opened a new screen or dialog
-- Settings > Your data: opened a new screen or dialog
-- Settings > Privacy and security: opened a new screen or dialog
-- Settings > Advanced: opened a new screen or dialog
-- Settings > Help: opened another app (com.android.chrome)
-- Settings > About: opened a new screen or dialog
+- Settings > Equaliser: changed something on the page
+- Settings > About Equaliser: opened a new screen or dialog
+- Settings > This phone, Flat: opened a new screen or dialog
+- Settings > About This phone: opened a new screen or dialog
+- Settings > Gapless playback: **nothing happened**
+- Settings > About Gapless playback: opened a new screen or dialog
+- Settings > Volume levelling, By album: opened a new screen or dialog
+- Settings > About Volume levelling: opened a new screen or dialog
+- Settings > Keep the screen on with lyrics: changed something on the page
 
 ## dark
 
@@ -129,5 +129,5 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 
 ## The icon on the home screen
 
-0 problems
+1 problems
 ```
