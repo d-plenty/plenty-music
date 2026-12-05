@@ -2,22 +2,11 @@
 
 ## Problems
 
-- WAV: 'Tone WAV' isn't in the library.
-- MP3: 'Tone MP3' isn't in the library.
-- FLAC: 'Tone FLAC' isn't in the library.
-- AAC (M4A): 'Tone AAC' isn't in the library.
-- ALAC (M4A): 'Tone ALAC' isn't in the library.
-- Ogg Vorbis: 'Tone OGG' isn't in the library.
-- Opus: 'Tone OPUS' isn't in the library.
 - AC-3: 'Tone AC3' isn't in the library.
 - Matroska audio: 'Tone MKA' isn't in the library.
 - The Listen button isn't in the top bar.
 - Library's Offline switch wasn't found.
-- The test album wasn't in Albums.
-- Home and Library settings: 'Opens on' is missing.
-- Home and Library settings: 'Home shows' is missing.
-- Home and Library settings: 'Pinned' is missing.
-- Home and Library settings: 'Carry on' is missing.
+- The album page has no Pin to Home button.
 
 # Music checks: org.plentysoftware.music.debug
 
@@ -40,19 +29,19 @@ Library: Songs
 ## Formats
 
 
-**Problem:** WAV: 'Tone WAV' isn't in the library.
+- WAV: plays.
 
-**Problem:** MP3: 'Tone MP3' isn't in the library.
+- MP3: plays.
 
-**Problem:** FLAC: 'Tone FLAC' isn't in the library.
+- FLAC: plays.
 
-**Problem:** AAC (M4A): 'Tone AAC' isn't in the library.
+- AAC (M4A): plays.
 
-**Problem:** ALAC (M4A): 'Tone ALAC' isn't in the library.
+- ALAC (M4A): plays.
 
-**Problem:** Ogg Vorbis: 'Tone OGG' isn't in the library.
+- Ogg Vorbis: plays.
 
-**Problem:** Opus: 'Tone OPUS' isn't in the library.
+- Opus: plays.
 
 **Problem:** AC-3: 'Tone AC3' isn't in the library.
 
@@ -74,18 +63,12 @@ Library: Songs
 ## Pinning
 
 
-**Problem:** The test album wasn't in Albums.
+**Problem:** The album page has no Pin to Home button.
 
 ![Settings: Home and Library](shots/003-settings-home-and-library.png)  
 Settings: Home and Library
 
-**Problem:** Home and Library settings: 'Opens on' is missing.
-
-**Problem:** Home and Library settings: 'Home shows' is missing.
-
-**Problem:** Home and Library settings: 'Pinned' is missing.
-
-**Problem:** Home and Library settings: 'Carry on' is missing.
+- Home sections move up and down.
 
 
 - No wrong-thread player use in the log.
