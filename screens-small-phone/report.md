@@ -58,6 +58,8 @@ Settings > Speakers
 
 - Settings > Speakers: opened a new screen or dialog
 
+- Settings > Car mode, Opens by itself: opened another app (com.google.android.apps.nexuslauncher)
+
 
 ## dark
 
@@ -113,9 +115,14 @@ Settings > Speakers
 
 - Settings > Speakers: opened a new screen or dialog
 
+![Settings > Car mode, Opens by itself](shots/027-settings-car-mode-opens-by-itself.png)  
+Settings > Car mode, Opens by itself
+
+- Settings > Car mode, Opens by itself: opened a new screen or dialog
+
 
 ## The icon on the home screen
 
 
-![app drawer](shots/027-app-drawer.png)  
+![app drawer](shots/028-app-drawer.png)  
 app drawer
