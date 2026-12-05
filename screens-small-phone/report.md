@@ -74,53 +74,41 @@ dark: first open 3
 ![dark: first open 4](shots/017-dark-first-open-4.png)  
 dark: first open 4
 
-![dark: first open 5](shots/018-dark-first-open-5.png)  
-dark: first open 5
-
-![dark: first open 6](shots/019-dark-first-open-6.png)  
-dark: first open 6
-
-![dark: first open 7](shots/020-dark-first-open-7.png)  
-dark: first open 7
-
-![dark: first open 8](shots/021-dark-first-open-8.png)  
-dark: first open 8
-
-![dark: main screen](shots/022-dark-main-screen.png)  
+![dark: main screen](shots/018-dark-main-screen.png)  
 dark: main screen
 
-![dark: top bar Listen: find out what's playing](shots/023-dark-top-bar-listen-find-out-what-s-playing.png)  
+![dark: top bar Listen: find out what's playing](shots/019-dark-top-bar-listen-find-out-what-s-playing.png)  
 dark: top bar Listen: find out what's playing
 
-![dark: settings](shots/024-dark-settings.png)  
+![dark: settings](shots/020-dark-settings.png)  
 dark: settings
 
-![Settings > Music sources, 1 on](shots/025-settings-music-sources-1-on.png)  
+![Settings > Music sources, 1 on](shots/021-settings-music-sources-1-on.png)  
 Settings > Music sources, 1 on
 
 - Settings > Music sources, 1 on: opened a new screen or dialog
 
-![Settings > Sound, Flat on This phone](shots/026-settings-sound-flat-on-this-phone.png)  
+![Settings > Sound, Flat on This phone](shots/022-settings-sound-flat-on-this-phone.png)  
 Settings > Sound, Flat on This phone
 
 - Settings > Sound, Flat on This phone: opened a new screen or dialog
 
-![Settings > Streaming and downloads](shots/027-settings-streaming-and-downloads.png)  
+![Settings > Streaming and downloads](shots/023-settings-streaming-and-downloads.png)  
 Settings > Streaming and downloads
 
 - Settings > Streaming and downloads: opened a new screen or dialog
 
-![Settings > Listen, Shazam](shots/028-settings-listen-shazam.png)  
+![Settings > Listen, Shazam](shots/024-settings-listen-shazam.png)  
 Settings > Listen, Shazam
 
 - Settings > Listen, Shazam: opened a new screen or dialog
 
-![Settings > Requests](shots/029-settings-requests.png)  
+![Settings > Requests](shots/025-settings-requests.png)  
 Settings > Requests
 
 - Settings > Requests: opened a new screen or dialog
 
-![Settings > Speakers](shots/030-settings-speakers.png)  
+![Settings > Speakers](shots/026-settings-speakers.png)  
 Settings > Speakers
 
 - Settings > Speakers: opened a new screen or dialog
@@ -129,5 +117,5 @@ Settings > Speakers
 ## The icon on the home screen
 
 
-![app drawer](shots/031-app-drawer.png)  
+![app drawer](shots/027-app-drawer.png)  
 app drawer
